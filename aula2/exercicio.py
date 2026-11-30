@@ -1,0 +1,5 @@
+numero = int (input("Digite o número:"))
+print(f"antecessor {numero -1}")
+print(f"sucessor {numero +1}")
+numero = float(input("Digite um valor: "))
+print(f"Em centímetros: {numero * 100} cm\nEm milímetros: {numero * 1000} mm.")
