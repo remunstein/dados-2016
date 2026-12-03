@@ -1,0 +1,1 @@
+frutas = ["morango", "tangerina", "abacaxi", "uva"]
