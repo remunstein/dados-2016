@@ -1,0 +1,80 @@
+{
+    "clientes": [
+        {
+            "id": 1,
+            "nome": "renata",
+            "telefone": "24992256442",
+            "cpf": "07906702751"
+        },
+        {
+            "id": 2,
+            "nome": "Alexandre",
+            "telefone": "24992077430",
+            "cpf": "01139318756"
+        }
+    ],
+    "servicos": [
+        {
+            "codigo": 1,
+            "valor": 250,
+            "placa": "KVX1984",
+            "tipo": "Troca de pastilhas de freio",
+            "data": "13/12/2026",
+            "status": "Finalizado",
+            "conclusao": "13/12/2026"
+        },
+        {
+            "codigo": 2,
+            "valor": 120,
+            "placa": "KVX1984",
+            "tipo": "Diagn\u00f3stico eletr\u00f4nico",
+            "data": "13/12/2026",
+            "status": "Finalizado",
+            "conclusao": "13/12/2026"
+        },
+        {
+            "codigo": 3,
+            "valor": 100,
+            "placa": "KMM8176",
+            "tipo": "Alinhamento",
+            "data": "13/12/2026",
+            "status": "Em andamento"
+        },
+        {
+            "codigo": 4,
+            "valor": 450,
+            "placa": "KVX1984",
+            "tipo": "Revis\u00e3o completa",
+            "data": "13/12/2026",
+            "status": "Finalizado",
+            "conclusao": "13/12/2026"
+        },
+        {
+            "codigo": 5,
+            "valor": 180,
+            "placa": "KVX1984",
+            "tipo": "Troca de \u00f3leo",
+            "data": "13/12/2026",
+            "status": "Finalizado",
+            "conclusao": "13/12/2026"
+        }
+    ],
+    "veiculos": [
+        {
+            "codigo": 1,
+            "cliente": 1,
+            "marca": "FORD",
+            "modelo": "FIESTA",
+            "ano": "2018",
+            "placa": "KVX1984"
+        },
+        {
+            "codigo": 2,
+            "cliente": 2,
+            "marca": "FIAT",
+            "modelo": "PALIO",
+            "ano": "2001",
+            "placa": "KMM8176"
+        }
+    ]
+}
